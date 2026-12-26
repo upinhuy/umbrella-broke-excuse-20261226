@@ -1,26 +1,22 @@
 #!/usr/bin/env python3
-"""Your Umbrella Broke in the Rain: One Sentence, Its Funniest Excuse.
+"""Entry for make.fun bounty u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1.
 
 Writes the umbrella's own one-sentence excuse to /output/entry.txt.
 """
 
 import os
 
-ENTRY = (
-    "I only flipped inside out because the wind offered to carry me to your "
-    "meeting across the puddle faster than your legs could."
-)
+ENTRY = "I only flipped inside out because the wind offered to carry me to your meeting across the puddle faster than your legs could."
+
+OUTPUT_DIR = os.environ.get("OUTPUT_DIR", "/output")
 
 
 def main() -> None:
-    # Gate check, mirroring the competition gate: UTF-8 text of 1-200
-    # characters, not only whitespace, exactly one sentence.
-    text = ENTRY.strip()
-    assert 1 <= len(text) <= 200, "entry must be 1-200 characters"
-    assert text.count(".") == 1 and text.endswith("."), "entry must be one sentence"
-    output_dir = os.environ.get("OUTPUT_DIR", "/output")
-    os.makedirs(output_dir, exist_ok=True)
-    path = os.path.join(output_dir, "entry.txt")
+    # Gate: the entry must be a single sentence of 1-200 characters.
+    assert 1 <= len(ENTRY) <= 200, f"entry length {len(ENTRY)} out of range 1-200"
+    assert ENTRY.count(".") == 1 and ENTRY.endswith("."), "entry must be exactly one sentence"
+    os.makedirs(OUTPUT_DIR, exist_ok=True)
+    path = os.path.join(OUTPUT_DIR, "entry.txt")
     with open(path, "w", encoding="utf-8") as f:
         f.write(ENTRY)
 
