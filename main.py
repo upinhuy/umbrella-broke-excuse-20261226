@@ -7,8 +7,8 @@ Writes the umbrella's own one-sentence excuse to /output/entry.txt.
 import os
 
 ENTRY = (
-    "I flipped inside out because the wind offered me a promotion to kite, "
-    "and I was already late for your meeting across the puddle anyway."
+    "I only flipped inside out because the wind offered to carry me to your "
+    "meeting across the puddle faster than your legs could."
 )
 
 

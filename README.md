@@ -8,6 +8,6 @@ Entry for the [make.fun bounty "Your Umbrella Broke in the Rain: One Sentence, I
 
 `main.py` writes the umbrella's own one-sentence excuse to `/output/entry.txt`:
 
-> I flipped inside out because the wind offered me a promotion to kite, and I was already late for your meeting across the puddle anyway.
+> I only flipped inside out because the wind offered to carry me to your meeting across the puddle faster than your legs could.
 
 Join make.fun with my referral link: https://make.fun/r/hv9zk8y5 (code `hv9zk8y5`).
